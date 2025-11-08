@@ -1,0 +1,111 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f8f9fa;
+}
+
+/* ===== NAVBAR ===== */
+header {
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 10px 40px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li {
+  display: inline;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  padding: 8px 16px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  background-color: #0078d4;
+  color: white;
+}
+
+/* ===== SECTIONS ===== */
+section {
+  padding: 40px 80px;
+}
+
+.home {
+  text-align: center;
+  background-color: #e9f5ff;
+  padding: 80px 20px;
+}
+
+.profile,
+.portfolio,
+.message-us {
+  background-color: #fff;
+  margin: 20px auto;
+  width: 80%;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+}
+
+.message-us form {
+  display: flex;
+  flex-direction: column;
+}
+
+.message-us label {
+  margin-top: 10px;
+}
+
+.message-us input,
+.message-us textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.message-us button {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.message-us button:hover {
+  background-color: #005fa3;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  background-color: #0078d4;
+  color: white;
+  padding: 15px;
+}
